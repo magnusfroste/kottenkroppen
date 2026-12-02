@@ -229,8 +229,8 @@
         '<path d="M530 286 q56 10 62 70 q6 56 -26 76 q-28 18 -40 -6 q-8 -18 -6 -66 q2 -54 10 -74z" fill="transparent" stroke="transparent" stroke-width="24"/>'
     },
     hjärta: {
-      syn: '<path d="M466 352 q0 -26 24 -26 q26 0 26 28 q0 34 -30 58 q-30 -24 -30 -58 q0 -28 26 -28 q24 0 24 26z" fill="#c8473c" transform="translate(4 6)"/>',
-      hit: '<path d="M466 352 q0 -26 24 -26 q26 0 26 28 q0 34 -30 58 q-30 -24 -30 -58 q0 -28 26 -28 q24 0 24 26z" fill="transparent" stroke="transparent" stroke-width="34" transform="translate(4 6)"/>'
+      syn: '<path d="M472 346 C472 326 446 320 440 340 C434 360 452 380 472 396 C492 380 510 360 504 340 C498 320 472 326 472 346z" fill="#c8473c" transform="translate(4 6)"/>',
+      hit: '<path d="M472 346 C472 326 446 320 440 340 C434 360 452 380 472 396 C492 380 510 360 504 340 C498 320 472 326 472 346z" fill="transparent" stroke="transparent" stroke-width="34" transform="translate(4 6)"/>'
     },
     matstrupe: {
       syn: '<path d="M500 268 v56 q0 44 34 62 l30 16" fill="none" stroke="#cf9a68" stroke-width="16" stroke-linecap="round"/>',
