@@ -59,5 +59,12 @@ window.__ROST = {
  "stjärnor totalt.": "75523124e4",
  "Nu blir det svårare!": "b2aab7948d",
  "Nu får du höra vad organet gör i stället för vad det heter.": "406ba2240a",
- "Nu handlar det om hur organen hjälps åt.": "dee53a32c9"
+ "Nu handlar det om hur organen hjälps åt.": "dee53a32c9",
+ "Rundan är klar. 0 av 6 rätt.": "2358c7cf55",
+ "Rundan är klar. 1 av 6 rätt.": "65060346a5",
+ "Rundan är klar. 2 av 6 rätt.": "ac22a4e6cb",
+ "Rundan är klar. 3 av 6 rätt.": "eb24ac3f73",
+ "Rundan är klar. 4 av 6 rätt.": "8a4d54fcac",
+ "Rundan är klar. 5 av 6 rätt.": "5ae72c80b5",
+ "Rundan är klar. 6 av 6 rätt.": "4d10b1ab4c"
 };
