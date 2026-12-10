@@ -315,6 +315,7 @@
   function nyUppgift() {
     S.p = uppgift(S.niva, S.p ? S.p.nyckel : null);
     S.klar = false; S.fel = 0; S.visaRatt = false; S.valda = [];
+    document.getElementById("nastarad").hidden = true;
     kottenByt("glad");
     ritaScen(); ritaPrickar(); ritaFraga(); ritaSvar("");
     sag(S.p.fraga);
@@ -345,11 +346,7 @@
       setTimeout(function () { ljud(780, 0.14, "sine"); }, 130);
       setTimeout(function () { ljud(1040, 0.18, "sine"); }, 260);
       sag(S.p.text);
-      setTimeout(function () {
-        if (S.skarm !== "spel") return;
-        kottenByt("glad");
-        if (S.item >= RUNDA) rundaKlar(); else nyUppgift();
-      }, 3200);
+      visaNasta();
       return;
     }
 
@@ -368,18 +365,26 @@
       ritaSvar("Här är det: " + S.p.text);
       sag("Titta här. " + S.p.text);
       kottenByt("tanker");
-      setTimeout(function () {
-        if (S.skarm !== "spel") return;
-        S.item++; S.klar = true;
-        kottenByt("glad");
-        if (S.item >= RUNDA) rundaKlar(); else nyUppgift();
-      }, 4800);
+      S.item++;
+      visaNasta();
     } else {
       sag("Tänk efter. " + S.p.fraga);
       spar("hint");
       setTimeout(function () { if (!S.klar) kottenByt("glad"); }, 900);
       startIdle();
     }
+  }
+
+  /* Nästa: rösten får läsa klart förklaringen tills barnet trycker. Ingen klocka går vidare. */
+  function visaNasta() {
+    document.getElementById("nastarad").hidden = false;
+    document.getElementById("nasta").scrollIntoView({ block: "nearest" });
+  }
+  function gaVidare() {
+    if (S.skarm !== "spel" || !S.klar) return;
+    document.getElementById("nastarad").hidden = true;
+    kottenByt("glad");
+    if (S.item >= RUNDA) rundaKlar(); else nyUppgift();
   }
 
   function rundaKlar() {
@@ -457,6 +462,7 @@
     });
     document.getElementById("spela").addEventListener("click", function () { ljud(600, 0.1); startaRunda(1); });
     document.getElementById("hjalp").addEventListener("click", tipsa);
+    document.getElementById("nasta").addEventListener("click", gaVidare);
     document.getElementById("ljud").addEventListener("click", function () {
       ljudPa = !ljudPa;
       if (!ljudPa && window.__rostStopp) window.__rostStopp();

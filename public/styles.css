@@ -86,6 +86,7 @@ h1,h2,p{margin:0}
   font-size:clamp(14px,2vmin,19px);font-weight:600;color:var(--accent-mörk);
   max-width:70ch;line-height:1.22;
 }
+.nastarad{display:flex;flex:0 0 auto}
 .prickar{display:flex;gap:5px}
 .prickar i{width:clamp(7px,1.3vmin,11px);height:clamp(7px,1.3vmin,11px);border-radius:50%;
   background:color-mix(in srgb,var(--accent) 22%,#fff);border:1px solid color-mix(in srgb,var(--accent) 35%,#fff)}
